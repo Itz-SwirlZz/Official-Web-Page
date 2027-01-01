@@ -58,5 +58,4 @@ It is the source layer everything else extends from.
 
 ## Navigation
 
-Return to:
-- [Main Hub](../index.md)
+[Return to Official Homepage](/Official-Web-Page/)
